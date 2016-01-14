@@ -106,7 +106,7 @@ The SDK provides two fast integration methods :
 
 You can download a sample application which regroups the box methods. [Click here to download the project][sampleApp].
 
-[sampleApp]: https://github.com/Adictiz/Android-Box-SDK/blob/master/Box-SampleProject-1.0.1.zip
+[sampleApp]: https://github.com/Adictiz/Android-Box-SDK/blob/master/Box-SampleProject-1.0.1.zip?raw=true
 [archive]: https://github.com/Adictiz/Android-Box-SDK/blob/master/Box-Android-SDK-1.0.1.zip?raw=true "Box Android SDK archive"
 [customURL]: https://github.com/Adictiz/Android-Box-SDK/wiki/Custom-URL
 [customization]: https://github.com/Adictiz/Android-Box-SDK/wiki/Customization
