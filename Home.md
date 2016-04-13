@@ -41,6 +41,12 @@ In your Android manifest file, add if needed the INTERNET permission :
 <uses-permission android:name="android.permission.INTERNET" />
 ```
 
+If you need to manage picture (upload, camera) in your campaign, don't forget to add the storage permission :
+```
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+```
+ 
+
 and add the `BoxActivity` inside the `<application>` block :
 ```
 <activity android:name="com.adictiz.box.app.BoxActivity" android:configChanges="keyboardHidden|orientation|screenSize" />
