@@ -36,12 +36,12 @@ These instructions assume that you have downloaded [the Box Android SDK archive]
 
 Once you have integrated the Box Android SDK into your project, you just have to follow these steps to start displaying your Box campaign.
 
-In your Android manifest file, add if needed the INTERNET permission :
+In your Android manifest file, add the INTERNET permission :
 ```
 <uses-permission android:name="android.permission.INTERNET" />
 ```
 
-If you need to manage picture (upload, camera) in your campaign, don't forget to add the storage permission :
+If you need to manage picture (upload, camera) in your campaign, don't forget to add the WRITE EXTERNAL STORAGE permission :
 ```
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
 ```
